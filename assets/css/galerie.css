@@ -1,0 +1,89 @@
+/* =========================================
+   Galerie photos : mosaïque
+   ========================================= */
+
+/* Moins d'espace autour de la galerie, pour laisser les photos respirer */
+#main > .galerie-section {
+    padding: 2rem !important;
+}
+
+/* Les photos se rangent en colonnes, avec des hauteurs différentes */
+.galerie {
+    column-count: 3;
+    column-gap: 0.75rem;
+}
+
+.galerie figure {
+    margin: 0 0 0.75rem 0;
+    overflow: hidden;
+    break-inside: avoid;
+    cursor: zoom-in;
+    background: #eeeeee;
+}
+
+.galerie img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.5s ease, opacity 0.3s ease;
+}
+
+.galerie figure:hover img {
+    transform: scale(1.04);
+    opacity: 0.92;
+}
+
+/* Formes forcées (facultatif) : ajoute une de ces classes sur un <figure>
+   pour recadrer la photo, même si toutes tes photos ont le même format */
+.galerie figure.carre img    { aspect-ratio: 1 / 1;  object-fit: cover; }
+.galerie figure.haute img    { aspect-ratio: 3 / 4;  object-fit: cover; }
+.galerie figure.tres-haute img { aspect-ratio: 2 / 3; object-fit: cover; }
+.galerie figure.large img    { aspect-ratio: 4 / 3;  object-fit: cover; }
+
+/* Photo affichée en grand */
+#lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 20000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: rgba(18, 22, 27, 0.94);
+    cursor: zoom-out;
+}
+
+#lightbox.ouvert {
+    display: flex;
+}
+
+#lightbox img {
+    max-width: 94vw;
+    max-height: 88vh;
+    box-shadow: 0 0 3rem rgba(0, 0, 0, 0.5);
+}
+
+#lightbox .fermer {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.75rem;
+    color: #ffffff;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+/* Téléphone : 2 colonnes et petits espaces, comme sur ta capture */
+@media screen and (max-width: 736px) {
+    #main > .galerie-section {
+        padding: 1rem !important;
+    }
+
+    .galerie {
+        column-count: 2;
+        column-gap: 0.5rem;
+    }
+
+    .galerie figure {
+        margin-bottom: 0.5rem;
+    }
+}

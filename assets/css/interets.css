@@ -1,0 +1,66 @@
+/* =========================================
+   Page : mes centres d'intérêt
+   ========================================= */
+
+#main > .interet-section {
+    padding: 1.5rem 4rem 0.5rem 4rem;
+}
+
+/* Grande photo avec le texte dessus */
+.interet-fond {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 26rem;
+    background-color: #3a4048;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Voile sombre pour que le texte reste lisible */
+.interet-fond:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(18, 22, 27, 0.85), rgba(18, 22, 27, 0.1));
+}
+
+.interet-texte {
+    position: relative;
+    width: 100%;
+    padding: 2.5rem;
+}
+
+/* Titre et texte alignés à gauche, en blanc */
+#main > .interet-section .interet-texte h3 {
+    color: #ffffff;
+    text-align: left;
+    margin: 0 0 0.75rem 0;
+}
+
+#main > .interet-section .interet-texte p {
+    color: #ffffff;
+    text-align: left;
+    max-width: 38rem;
+    margin: 0;
+    line-height: 2;
+}
+
+@media screen and (max-width: 736px) {
+    #main > .interet-section {
+        padding: 1rem 1rem 0.25rem 1rem;
+    }
+
+    .interet-fond {
+        min-height: 22rem;
+    }
+
+    .interet-texte {
+        padding: 1.5rem;
+    }
+
+    #main > .interet-section .interet-texte p {
+        line-height: 1.8;
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,52 @@
+Page expérience : Harmony Group
+
+
+En-tête centré : 
+#main header.major,
+#main header.major > .date,
+#main header.major > h1,
+#main header.major > p {
+    text-align: center !important;
+}
+
+#main header.major > .date {
+    display: flex !important;
+    justify-content: center !important;
+}
+
+Texte du récit :
+#main .post > p,
+#main .post > ul:not(.actions),
+#main .post > h3 {
+    text-align: left;
+}
+
+Intertitres :
+#main .post > h3 {
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+
+Listes à puces :
+#main .post > ul:not(.actions) {
+    padding-left: 1.5rem;
+}
+
+#main .post > ul:not(.actions) li {
+    margin-bottom: 0.6rem;
+}
+
+Boutons (rapport de stage, retour) :
+#main .post > ul.actions {
+    justify-content: center;
+    margin-top: 2.5rem;
+}
+
+body { background-color: #ffe6e6; }
+
+
+.posts .image.fit img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
