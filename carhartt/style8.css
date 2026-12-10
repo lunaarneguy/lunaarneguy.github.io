@@ -1,0 +1,44 @@
+h1
+{
+	text-align: center;
+}
+h1, em
+{
+	text-decoration: blink;
+}
+
+h2
+{
+	text-align: center;
+}
+h2, em
+{
+	color: pink;
+}
+
+.texte_vert
+{
+	color: lightgreen;
+}
+.centre
+{
+	text-align: center;
+}
+
+.souligne
+{
+	text-decoration: underline;
+}
+
+.texte_bleu
+{
+	color: blue;
+}
+
+
+
+
+.cadre
+{
+border: 3px blue double;
+}
